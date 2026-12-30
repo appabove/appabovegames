@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="title.png" alt="Armadillo Gold Rush" width="500">
+  <img src="images/title.png" alt="Armadillo Gold Rush" width="500">
 </p>
 
 <p align="center">
