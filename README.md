@@ -7,6 +7,8 @@ Games include:
 * [Chip Chain](chip-chain/README.md)
 * Rocket Blocks
 * Kangaroos vs Robots
-* Jail Trail / Cadena de Presos / Cadena de Niños
+* [Jail Trail / Cadena de Presos / Cadena de Niños](jail-trail/README.md)
+* [Monster Smash](monster-smash/README.md)
+* [Blingster Battle](blingster-battle/README.md)
 * Home Run
 * Pocket Puppy Mobile
