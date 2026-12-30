@@ -1,6 +1,10 @@
 # AppAbove Games
 
-AppAbove Games was a games publisher started in 2003 for mobile phones.
+AppAbove Games was a mobile games publisher, founded in 2003 to develop and publish original, high-quality games that appeal to a broad audience. The company had offices in Manhattan, San Diego and San Francisco.
+
+We started on feature phones (BREW and J2ME) and later released games for smartphones, including iOS and Android. Our games reached players through 25 carriers in 14 countries, with best-sellers in Latin America such as Armadillo Gold Rush, Jail Trail and Cadena de Presos.
+
+Our sister company, AppAbove, Inc., made language-learning and productivity apps, including Spanish Anywhere.
 
 Games include:
 * [Armadillo Gold Rush](armadillo-gold-rush/README.md)
