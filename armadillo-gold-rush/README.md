@@ -8,7 +8,9 @@
   <img src="images/google-play-badge.png" alt="Get it on Google Play" height="56">
 </p>
 
-<p align="center"><a href="https://www.youtube.com/watch?v=1x60fIXwnTc">▶ Watch the trailer</a></p>
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=1x60fIXwnTc"><img src="images/trailer.jpg" alt="Watch the Armadillo Gold Rush trailer on YouTube" width="90%"></a>
+</p>
 
 ## Available Now on iOS + Android
 
