@@ -9,10 +9,10 @@ Our sister company, AppAbove, Inc., made language-learning and productivity apps
 Games include:
 * [Armadillo Gold Rush](armadillo-gold-rush/README.md)
 * [Chip Chain](chip-chain/README.md)
-* Rocket Blocks
-* Kangaroos vs Robots
+* [Rocket Blocks](rocket-blocks/README.md)
+* [Kangaroos vs Robots](kangaroos-vs-robots/README.md)
 * [Jail Trail / Cadena de Presos / Cadena de Niños](jail-trail/README.md)
 * [Monster Smash](monster-smash/README.md)
 * [Blingster Battle](blingster-battle/README.md)
-* Home Run
+* [Home Run](home-run/README.md)
 * [Pocket Puppy Mobile](pocket-puppy/README.md)
