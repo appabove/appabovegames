@@ -11,4 +11,4 @@ Games include:
 * [Monster Smash](monster-smash/README.md)
 * [Blingster Battle](blingster-battle/README.md)
 * Home Run
-* Pocket Puppy Mobile
+* [Pocket Puppy Mobile](pocket-puppy/README.md)
